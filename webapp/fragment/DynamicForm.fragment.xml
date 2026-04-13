@@ -1,0 +1,9 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+
+  <VBox>
+    <Input value="{formModel>/name}" placeholder="Toy Name"/>
+    <Input value="{formModel>/price}" placeholder="Price"/>
+    <Input value="{formModel>/category}" placeholder="Category"/>
+  </VBox>
+
+</core:FragmentDefinition>

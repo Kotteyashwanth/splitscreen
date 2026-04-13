@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+
+  <Dialog title="Toy Entry Form">
+
+    <VBox class="sapUiSmallMargin">
+
+      <!-- Dynamic Fragment will be loaded here -->
+      <VBox id="dynamicContainer"/>
+
+    </VBox>
+
+    <beginButton>
+      <Button text="Submit" press="onSubmit"/>
+    </beginButton>
+
+    <endButton>
+      <Button text="Close" press="onCloseDialog"/>
+    </endButton>
+
+  </Dialog>
+
+</core:FragmentDefinition>

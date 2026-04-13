@@ -1,0 +1,23 @@
+<mvc:View
+  controllerName="project7.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page title="MiniSo Toy Shop - Page1">
+
+    <VBox class="sapUiSmallMargin">
+
+      <!-- 🔥 STATIC FORM -->
+      <Title text="Toy Details (Static Form)" level="H3"/>
+
+      <Input value="{formModel>/name}" editable="false"/>
+      <Input value="{formModel>/price}" editable="false"/>
+      <Input value="{formModel>/category}" editable="false"/>
+
+      <Button text="Open Form Dialog" press="onOpenDialog"/>
+      <Button text="Go to Page2" press="onNavToPage2"/>
+
+    </VBox>
+
+  </Page>
+</mvc:View>

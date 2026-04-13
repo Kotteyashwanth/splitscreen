@@ -1,0 +1,24 @@
+{
+  "toys": [
+    { "id": "1", "name": "Teddy Bear", "price": "₹499", "category": "Soft Toy" },
+    { "id": "2", "name": "Mini Car", "price": "₹199", "category": "Vehicle" },
+    { "id": "3", "name": "Doll", "price": "₹299", "category": "Kids" },
+    { "id": "4", "name": "Puzzle Set", "price": "₹399", "category": "Brain" },
+    { "id": "5", "name": "Robot Toy", "price": "₹699", "category": "Electronic" },
+    { "id": "6", "name": "Ball", "price": "₹99", "category": "Sports" },
+    { "id": "7", "name": "Train Set", "price": "₹899", "category": "Vehicle" },
+    { "id": "8", "name": "Blocks", "price": "₹349", "category": "Learning" },
+    { "id": "9", "name": "Drone Toy", "price": "₹1299", "category": "Electronic" },
+    { "id": "10", "name": "Action Figure", "price": "₹499", "category": "Hero" },
+    { "id": "11", "name": "Barbie Doll", "price": "₹799", "category": "Kids" },
+    { "id": "12", "name": "Water Gun", "price": "₹299", "category": "Fun" },
+    { "id": "13", "name": "Remote Car", "price": "₹999", "category": "Vehicle" },
+    { "id": "14", "name": "Toy Kitchen", "price": "₹1199", "category": "Play Set" },
+    { "id": "15", "name": "Animal Set", "price": "₹499", "category": "Kids" },
+    { "id": "16", "name": "Magic Board", "price": "₹199", "category": "Learning" },
+    { "id": "17", "name": "Building Kit", "price": "₹599", "category": "DIY" },
+    { "id": "18", "name": "Soft Rabbit", "price": "₹399", "category": "Soft Toy" },
+    { "id": "19", "name": "Mini Helicopter", "price": "₹1499", "category": "Electronic" },
+    { "id": "20", "name": "Toy Guitar", "price": "₹699", "category": "Music" }
+  ]
+}

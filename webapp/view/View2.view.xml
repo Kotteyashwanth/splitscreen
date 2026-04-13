@@ -1,0 +1,77 @@
+<mvc:View
+  controllerName="project7.controller.View2"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <HBox width="100%">
+
+    <!-- 🔹 TABLE SIDE -->
+    <VBox id="tableBox" width="100%" class="sapUiSmallMargin">
+
+      <SearchField
+        placeholder="Search by Name..."
+        liveChange="onSearch"/>
+
+      <Table
+        id="toyTable"
+        items="{/toys}"
+        mode="SingleSelectLeft"
+        selectionChange="onSelect">
+
+        <columns>
+          <Column><Text text="ID"/></Column>
+          <Column><Text text="Name"/></Column>
+        </columns>
+
+        <items>
+          <ColumnListItem>
+            <cells>
+              <Text text="{id}"/>
+              <Text text="{name}"/>
+            </cells>
+          </ColumnListItem>
+        </items>
+
+      </Table>
+
+    </VBox>
+
+    <VBox
+        id="detailBox"
+        width="0%"
+        visible="false"
+        class="sapUiSmallMargin detailBox">
+
+        <!-- 🔥 HEADER WITH BACK BUTTON -->
+        <HBox justifyContent="SpaceBetween" alignItems="Center">
+
+            <Title text="Toy Details"/>
+
+            <Button
+            icon="sap-icon://nav-back"
+            type="Transparent"
+            press="onBackToTable"/>
+
+        </HBox>
+
+        <VBox class="sapUiSmallMarginTop">
+
+            <Text text="Category"/>
+            <Text text="{selectedModel>/category}" class="highlight"/>
+
+            <ObjectStatus
+                text="{selectedModel>/price}"
+                state="{
+                    path: 'selectedModel>/price',
+                    formatter: '.formatter.priceState'
+                }"/>
+            <Text text="Name"/>
+            <Text text="{selectedModel>/name}" class="highlight"/>
+
+        </VBox>
+
+    </VBox>
+
+  </HBox>
+
+</mvc:View>
